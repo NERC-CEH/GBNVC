@@ -1,4 +1,4 @@
-# GBNVC 0.1.0 (2026-07-09)
+# GBNVC 0.1.0 (2026-09-09)
 
 * Initial release, mostly equivalent to moving all NVC objects from `RMAVIS` v1.2.5.
 * Adding the objects `GBNVC::nvc_pquads_self_sims`, `GBNVC::calthion_pquads_self_sims`, `GBNVC::sowg_pquads_self_sims` 

@@ -128,7 +128,7 @@
 #' \describe{
 #'   \item{original_taxon_name}{The taxon name as it appears in the original NVC MS access database and volumes.}
 #'   \item{original_TVK}{The UKSI taxon version key associated with the original taxon name, see `UKVegTB::taxa_lookup`.}
-#'   \item{recommended_taxon_name}{The latest recommended name for the taxon concept recorded as the original name, see `UKVegTB::taxonomic_backbone`.}
+#'   \item{recommended_full_name}{The latest recommended name for the taxon concept recorded as the original name, see `UKVegTB::taxonomic_backbone`.}
 #'   \item{recommended_TVK}{The UKSI taxon version key associated with the recommended taxon name, see `UKVegTB::taxa_lookup`.}
 #'   \item{strata}{The strata for the taxon: c = Canopy, S = Shrub, and g = Ground.}
 #'   \item{nvc_taxon_name}{The taxon name, equivalent to the recommended taxon names with strata suffixes.}
